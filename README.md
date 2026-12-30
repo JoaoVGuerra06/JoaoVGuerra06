@@ -1,4 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o João Vítor 👋
+
+Técnico em Desenvolvimento de Sistemas pelo **COLTEC/UFMG**. Quero usar dados e programação para resolver problemas de **finanças, economia e Engenharia de Produção**.
+
+## Em destaque
+- **[webpic](https://github.com/JoaoVGuerra06/webpic)**: indicadores per capita de procedimentos do SUS, com gráficos e mapa. Projeto de iniciação científica.
+
+## Ferramentas
+Python · pandas · Flask · Plotly · SQL · HTML/CSS · Git
+
+## Contato
+[LinkedIn](https://linkedin.com/in/jo%C3%A3o-v%C3%ADtor-figueiredo-guerra-103699278) · joaovitorfguerra@gmail.com
+
 
 <!--
 **JoaoVGuerra06/JoaoVGuerra06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
