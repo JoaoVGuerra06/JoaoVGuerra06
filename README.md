@@ -2,6 +2,13 @@
 
 Técnico em Desenvolvimento de Sistemas pelo **COLTEC/UFMG**. Quero usar dados e programação para resolver problemas de **finanças, economia e Engenharia de Produção**.
 
+- 🔭 **Trabalhando em:** uma calculadora para decidir entre consertar, trocar ou investir
+- 🚜 **Próxima ideia:** organizar o rebanho e as finanças de uma pequena fazenda
+- 🌱 **Aprendendo:** análise de dados aplicada a finanças e engenharia econômica
+- 💬 **Pode me perguntar sobre:** Python, HTML e analise de dados
+- ⚡ **Fora do código:** toco guitarra e faço trekkings 
+
+
 ## Em destaque
 - **[webpic](https://github.com/JoaoVGuerra06/webpic)**: indicadores per capita de procedimentos do SUS, com gráficos e mapa. Projeto de iniciação científica.
 
